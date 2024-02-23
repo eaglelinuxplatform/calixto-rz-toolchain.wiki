@@ -8,17 +8,18 @@ $ sudo apt-get install git
 
 ```
 > Download toolchain from below link
-https://drive.google.com/file/d/1QJbLZEnB4rqKBdR5NfpayUxql-EQm7w3/view?usp=drive_link
 
-```
 * [RZ_G2L_V2L_Toolchain](https://drive.google.com/file/d/1QJbLZEnB4rqKBdR5NfpayUxql-EQm7w3/view?usp=drive_link)
+
+> Extract the Cross Compiler Toolchain tar
+```
+$ tar -xvf calixto-rz-toolchain.tar .
 
 ```
 
 > Install the Cross Compiler Toolchain
 
 ```
-$ cd calixto-rzg2-toolchain
 $ ./poky-glibc-x86_64-core-image-bsp-aarch64-smarc-rzg2l-toolchain-3.1.17.sh
 
 ```
