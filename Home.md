@@ -7,10 +7,11 @@
 $ sudo apt-get install git
 
 ```
-> Clone the toolchain repository
+> Download toolchain from below link
+https://drive.google.com/file/d/1QJbLZEnB4rqKBdR5NfpayUxql-EQm7w3/view?usp=drive_link
 
 ```
-$ git clone https://calixtolinuxplatform@bitbucket.org/calixtolinuxplatform/calixto-rzg2-toolchain.git
+* [RZ_G2L_V2L_Toolchain](https://drive.google.com/file/d/1QJbLZEnB4rqKBdR5NfpayUxql-EQm7w3/view?usp=drive_link)
 
 ```
 
